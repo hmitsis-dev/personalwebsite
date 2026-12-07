@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Harry Mitsis</title>
-  <meta name="description" content="Harry Mitsis - DevOps Engineer">
+  <meta name="description" content="Harry Mitsis - DevOps Engineer: cloud and infrastructure, web security, self-hosted AI">
 
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 
@@ -245,6 +245,8 @@
 
     @media (max-width: 420px) {
       .skills-grid { grid-template-columns: 1fr; }
+      /* Text links fill the taskbar on a phone, so the clock gives way */
+      .taskbar-clock { display: none; }
     }
 
     /* Taskbar */
@@ -282,8 +284,8 @@
 
     .taskbar-icons { display: flex; gap: 0.4rem; margin-left: 0.2rem; }
     .taskbar-icons a {
-      width: 32px;
       height: 32px;
+      padding: 0 0.6rem;
       border-radius: 4px;
       display: flex;
       align-items: center;
@@ -291,7 +293,8 @@
       background: rgba(255,255,255,0.12);
       border: 1px solid rgba(255,255,255,0.25);
       color: #fff;
-      font-size: 0.95rem;
+      font-size: 0.78rem;
+      font-weight: 600;
       text-decoration: none;
       flex-shrink: 0;
     }
@@ -321,7 +324,7 @@
 
     <div class="win">
       <div class="win-titlebar">
-        <span class="win-title">🖥️ Profile</span>
+        <span class="win-title">Profile</span>
         <span class="win-controls">
           <button class="win-btn min" title="Minimize">_</button>
           <button class="win-btn" title="Maximize">□</button>
@@ -330,18 +333,20 @@
       </div>
       <div class="win-body">
         <h1 class="profile-name">Harry Mitsis</h1>
-        <p class="profile-tagline">DevOps Engineer</p>
+        <p class="profile-tagline">DevOps Engineer · Cloud &amp; Infrastructure · Web Security · Self-hosted AI</p>
         <div class="meta-chips">
-          <span class="chip">🐍 pythonista</span>
-          <span class="chip">⚙️ devops</span>
-          <span class="chip">📍 italy</span>
+          <span class="chip">pythonista</span>
+          <span class="chip">devops</span>
+          <span class="chip">security</span>
+          <span class="chip">ai</span>
+          <span class="chip">italy</span>
         </div>
       </div>
     </div>
 
     <div class="win">
       <div class="win-titlebar">
-        <span class="win-title">📝 about.txt - Notepad</span>
+        <span class="win-title">about.txt - Notepad</span>
         <span class="win-controls">
           <button class="win-btn min" title="Minimize">_</button>
           <button class="win-btn" title="Maximize">□</button>
@@ -349,13 +354,13 @@
         </span>
       </div>
       <div class="win-body">
-        <p class="notepad-text">I build and break systems..sometimes in production.</p>
+        <p class="notepad-text">I build and break systems. Sometimes in production.</p>
       </div>
     </div>
 
     <div class="win">
       <div class="win-titlebar">
-        <span class="win-title">📁 Flagship Projects</span>
+        <span class="win-title">Flagship Projects</span>
         <span class="win-controls">
           <button class="win-btn min" title="Minimize">_</button>
           <button class="win-btn" title="Maximize">□</button>
@@ -367,17 +372,17 @@
         <div class="project-card">
           <div class="project-head">
             <span class="project-name"><a href="https://dkproperties.gr/el/" target="_blank">dkproperties.gr ↗</a></span>
-            <span class="project-tag">Full-Stack Deploy</span>
+            <span class="project-tag">Django · Wagtail</span>
           </div>
-          <p class="project-desc">Architected the entire deployment environment, host execution parameters, and automated delivery pipelines for a modern real estate management platform.</p>
+          <p class="project-desc">Real estate site in Corinth, Greece. Built and run end to end: server, CI deploys, backups.</p>
         </div>
 
         <div class="project-card">
           <div class="project-head">
-            <span class="project-name"><a href="https://wasitdown.dev/" target="_blank">wasitdown.dev ↗</a></span>
-            <span class="project-tag">Go · Archived</span>
+            <span class="project-name"><a href="https://www.elisium961.com/" target="_blank">elisium961.com ↗</a></span>
+            <span class="project-tag">Astro · Hono</span>
           </div>
-          <p class="project-desc">A historical incident tracker for major cloud and AI providers: a Go scraper collected status-page data into PostgreSQL, and a generator published it as a fully static site on Cloudflare Pages. Now archived; the source is still on GitHub.</p>
+          <p class="project-desc">Exhibition stand company in Italy. Astro and Hono on Cloudflare.</p>
         </div>
 
         <div class="project-card">
@@ -385,15 +390,22 @@
             <span class="project-name"><a href="https://hmitsis-dev.github.io/morphogen-chamber/" target="_blank">morphogen-chamber ↗</a></span>
             <span class="project-tag">WebGL2 · Sim</span>
           </div>
-          <p class="project-desc">A live Gray-Scott reaction-diffusion simulation running on the GPU: two virtual chemicals diffuse and react across a grid, spontaneously forming spots, stripes, and maze-like patterns with no design behind them &mdash; the same mechanism Turing proposed in 1952 for how a leopard gets its spots.</p>
+          <p class="project-desc">Reaction-diffusion on the GPU: two chemicals form spots and stripes, like a leopard&rsquo;s.</p>
         </div>
 
+        <div class="project-card">
+          <div class="project-head">
+            <span class="project-name">astrocious</span>
+            <span class="project-tag">Self-hosted AI</span>
+          </div>
+          <p class="project-desc">Private AI lab on a small ARM server: local LLM and memory search over my notes.</p>
+        </div>
       </div>
     </div>
 
     <div class="win">
       <div class="win-titlebar">
-        <span class="win-title">💼 Currently</span>
+        <span class="win-title">Currently</span>
         <span class="win-controls">
           <button class="win-btn min" title="Minimize">_</button>
           <button class="win-btn" title="Maximize">□</button>
@@ -419,7 +431,7 @@
         </p>
 
         <p class="prev-line">
-          <strong>🎓 Studies:</strong>
+          <strong>Studies:</strong>
           M.Sc. Global Entrepreneurship, Economics &amp; Management — Insubria / Bordeaux (2018–21) ·
           Accounting &amp; Finance — TEI of Patras (2012–17)
         </p>
@@ -428,7 +440,7 @@
 
     <div class="win">
       <div class="win-titlebar">
-        <span class="win-title">⚙️ System Properties</span>
+        <span class="win-title">System Properties</span>
         <span class="win-controls">
           <button class="win-btn min" title="Minimize">_</button>
           <button class="win-btn" title="Maximize">□</button>
@@ -439,23 +451,35 @@
         <div class="skills-grid">
           <div class="skill-card">
             <span class="skill-label">Core Automation</span>
-            <span class="skill-values">C#, Python, Go, Bash, TypeScript</span>
+            <span class="skill-values">C#, Python, Bash, TypeScript</span>
           </div>
           <div class="skill-card">
             <span class="skill-label">Orchestration</span>
-            <span class="skill-values">Docker, Kubernetes, Helm, ArgoCD</span>
+            <span class="skill-values">Docker, Kubernetes, Helm, ArgoCD, HAProxy</span>
           </div>
           <div class="skill-card">
             <span class="skill-label">Infrastructure As Code</span>
-            <span class="skill-values">Terraform, Ansible, Pipelines</span>
+            <span class="skill-values">Terraform, Ansible, CI/CD (GitHub Actions)</span>
           </div>
           <div class="skill-card">
             <span class="skill-label">Environments</span>
-            <span class="skill-values">Linux, Windows Server, Azure, AWS (CSAA), Pi, Proxmox</span>
+            <span class="skill-values">Linux, Windows Server, Azure, AWS (CSAA), Cloudflare, Pi, Proxmox</span>
           </div>
           <div class="skill-card">
-            <span class="skill-label">Monitoring</span>
-            <span class="skill-values">Grafana, OpenSearch</span>
+            <span class="skill-label">Web Stack</span>
+            <span class="skill-values">Astro, Hono, Django, Wagtail</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-label">Observability</span>
+            <span class="skill-values">Grafana, Loki, OpenTelemetry, OpenSearch</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-label">Security</span>
+            <span class="skill-values">Wazuh, Tailscale, SPF/DKIM/DMARC</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-label">AI</span>
+            <span class="skill-values">Local LLMs, RAG, evals</span>
           </div>
         </div>
       </div>
@@ -464,11 +488,11 @@
   </div>
 
   <div class="taskbar">
-    <a class="start-btn" href="#top">🪟 Start</a>
+    <a class="start-btn" href="#top">Start</a>
     <div class="taskbar-icons">
-      <a href="https://github.com/hmitsis-dev" target="_blank" title="GitHub">🐙</a>
-      <a href="https://www.linkedin.com/in/charilaos-mitsis-5220401bb/" target="_blank" title="LinkedIn">💼</a>
-      <a href="mailto:harrymitsis@yahoo.com" title="Email">✉️</a>
+      <a href="https://github.com/hmitsis-dev" target="_blank" title="GitHub">GitHub</a>
+      <a href="https://www.linkedin.com/in/charilaos-mitsis-5220401bb/" target="_blank" title="LinkedIn">LinkedIn</a>
+      <a href="mailto:harrymitsis@yahoo.com" title="Email">Email</a>
     </div>
     <span class="taskbar-clock" id="taskbar-clock">--:--</span>
   </div>
